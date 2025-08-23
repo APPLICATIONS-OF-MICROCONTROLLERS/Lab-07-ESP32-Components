@@ -1,10 +1,10 @@
 services:
   esp32-dev:
     image: espressif/idf:latest
-    container_name: esp32-lab6-1
+    container_name: esp32-lab7
     volumes:
       - .:/project
-    working_dir: /project
+    working_dir: /projectts
     tty: true
     stdin_open: true
     environment:
